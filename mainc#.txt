@@ -1,0 +1,35 @@
+using System;
+using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace PhoneNumberFormatter 
+{
+
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            FormatPhoneNumber();
+            Console.ReadLine();
+        }
+
+        private static void FormatPhoneNumber()
+        {
+            string phone = "05330563845";
+
+            // Insert spaces at positions 4,7 and 9
+            for (int i = 0; i < phone.Length; i++)
+            {
+                if (i == 4 || i == 7 || i == 9)
+                {
+                    Console.Write(" ");
+                }
+                Console.Write(phone[i]);
+            }
+        }
+    }
+
+}
